@@ -23,337 +23,358 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-a-post-with-image-galleries",
-      
-        title: "a post with image galleries",
-      
-      description: "this is what included image galleries could look like",
-      section: "Posts",
-      handler: () => {
+        },{id: "post-a-post-with-plotly-js",
         
-          window.location.href = "/sample-posts/2024/12/04/photo-gallery.html";
+          title: "a post with plotly.js",
         
-      },
-    },{id: "post-a-post-with-tabs",
-      
-        title: "a post with tabs",
-      
-      description: "this is what included tabs in a post could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included plotly.js code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2025/03/26/plotly.html";
+          
+        },
+      },{id: "post-a-post-with-image-galleries",
         
-          window.location.href = "/sample-posts/2024/05/01/tabs.html";
+          title: "a post with image galleries",
         
-      },
-    },{id: "post-a-post-with-typograms",
-      
-        title: "a post with typograms",
-      
-      description: "this is what included typograms code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included image galleries could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/12/04/photo-gallery.html";
+          
+        },
+      },{id: "post-a-post-with-tabs",
         
-          window.location.href = "/sample-posts/2024/04/29/typograms.html";
+          title: "a post with tabs",
         
-      },
-    },{id: "post-a-post-that-can-be-cited",
-      
-        title: "a post that can be cited",
-      
-      description: "this is what a post that can be cited looks like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included tabs in a post could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/05/01/tabs.html";
+          
+        },
+      },{id: "post-a-post-with-typograms",
         
-          window.location.href = "/sample-posts/2024/04/28/post-citation.html";
+          title: "a post with typograms",
         
-      },
-    },{id: "post-a-post-with-pseudo-code",
-      
-        title: "a post with pseudo code",
-      
-      description: "this is what included pseudo code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included typograms code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/04/29/typograms.html";
+          
+        },
+      },{id: "post-a-post-that-can-be-cited",
         
-          window.location.href = "/sample-posts/2024/04/15/pseudocode.html";
+          title: "a post that can be cited",
         
-      },
-    },{id: "post-a-post-with-code-diff",
-      
-        title: "a post with code diff",
-      
-      description: "this is how you can display code diffs",
-      section: "Posts",
-      handler: () => {
+        description: "this is what a post that can be cited looks like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/04/28/post-citation.html";
+          
+        },
+      },{id: "post-a-post-with-pseudo-code",
         
-          window.location.href = "/sample-posts/2024/01/27/code-diff.html";
+          title: "a post with pseudo code",
         
-      },
-    },{id: "post-a-post-with-advanced-image-components",
-      
-        title: "a post with advanced image components",
-      
-      description: "this is what advanced image components could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included pseudo code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/04/15/pseudocode.html";
+          
+        },
+      },{id: "post-a-post-with-code-diff",
         
-          window.location.href = "/sample-posts/2024/01/27/advanced-images.html";
+          title: "a post with code diff",
         
-      },
-    },{id: "post-a-post-with-vega-lite",
-      
-        title: "a post with vega lite",
-      
-      description: "this is what included vega lite code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is how you can display code diffs",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/27/code-diff.html";
+          
+        },
+      },{id: "post-a-post-with-advanced-image-components",
         
-          window.location.href = "/sample-posts/2024/01/27/vega-lite.html";
+          title: "a post with advanced image components",
         
-      },
-    },{id: "post-a-post-with-geojson",
-      
-        title: "a post with geojson",
-      
-      description: "this is what included geojson code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what advanced image components could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/27/advanced-images.html";
+          
+        },
+      },{id: "post-a-post-with-vega-lite",
         
-          window.location.href = "/sample-posts/2024/01/26/geojson-map.html";
+          title: "a post with vega lite",
         
-      },
-    },{id: "post-a-post-with-echarts",
-      
-        title: "a post with echarts",
-      
-      description: "this is what included echarts code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included vega lite code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/27/vega-lite.html";
+          
+        },
+      },{id: "post-a-post-with-geojson",
         
-          window.location.href = "/sample-posts/2024/01/26/echarts.html";
+          title: "a post with geojson",
         
-      },
-    },{id: "post-a-post-with-chart-js",
-      
-        title: "a post with chart.js",
-      
-      description: "this is what included chart.js code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included geojson code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/26/geojson-map.html";
+          
+        },
+      },{id: "post-a-post-with-echarts",
         
-          window.location.href = "/sample-posts/2024/01/26/chartjs.html";
+          title: "a post with echarts",
         
-      },
-    },{id: "post-a-post-with-tikzjax",
-      
-        title: "a post with TikZJax",
-      
-      description: "this is what included TikZ code could look like",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included echarts code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/26/echarts.html";
+          
+        },
+      },{id: "post-a-post-with-chart-js",
         
-          window.location.href = "/sample-posts/2023/12/12/tikzjax.html";
+          title: "a post with chart.js",
         
-      },
-    },{id: "post-a-post-with-bibliography",
-      
-        title: "a post with bibliography",
-      
-      description: "an example of a blog post with bibliography",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included chart.js code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2024/01/26/chartjs.html";
+          
+        },
+      },{id: "post-a-post-with-tikzjax",
         
-          window.location.href = "/sample-posts/2023/07/12/post-bibliography.html";
+          title: "a post with TikZJax",
         
-      },
-    },{id: "post-a-post-with-jupyter-notebook",
-      
-        title: "a post with jupyter notebook",
-      
-      description: "an example of a blog post with jupyter notebook",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included TikZ code could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/12/12/tikzjax.html";
+          
+        },
+      },{id: "post-a-post-with-bibliography",
         
-          window.location.href = "/sample-posts/2023/07/04/jupyter-notebook.html";
+          title: "a post with bibliography",
         
-      },
-    },{id: "post-a-post-with-custom-blockquotes",
-      
-        title: "a post with custom blockquotes",
-      
-      description: "an example of a blog post with custom blockquotes",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with bibliography",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/07/12/post-bibliography.html";
+          
+        },
+      },{id: "post-a-post-with-jupyter-notebook",
         
-          window.location.href = "/sample-posts/2023/05/12/custom-blockquotes.html";
+          title: "a post with jupyter notebook",
         
-      },
-    },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
-      
-        title: "a post with table of contents on a sidebar",
-      
-      description: "an example of a blog post with table of contents on a sidebar",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with jupyter notebook",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/07/04/jupyter-notebook.html";
+          
+        },
+      },{id: "post-a-post-with-custom-blockquotes",
         
-          window.location.href = "/sample-posts/2023/04/25/sidebar-table-of-contents.html";
+          title: "a post with custom blockquotes",
         
-      },
-    },{id: "post-a-post-with-audios",
-      
-        title: "a post with audios",
-      
-      description: "this is what included audios could look like",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with custom blockquotes",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/05/12/custom-blockquotes.html";
+          
+        },
+      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
         
-          window.location.href = "/sample-posts/2023/04/25/audios.html";
+          title: "a post with table of contents on a sidebar",
         
-      },
-    },{id: "post-a-post-with-videos",
-      
-        title: "a post with videos",
-      
-      description: "this is what included videos could look like",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with table of contents on a sidebar",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/04/25/sidebar-table-of-contents.html";
+          
+        },
+      },{id: "post-a-post-with-audios",
         
-          window.location.href = "/sample-posts/2023/04/24/videos.html";
+          title: "a post with audios",
         
-      },
-    },{id: "post-displaying-beautiful-tables-with-bootstrap-tables",
-      
-        title: "displaying beautiful tables with Bootstrap Tables",
-      
-      description: "an example of how to use Bootstrap Tables",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included audios could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/04/25/audios.html";
+          
+        },
+      },{id: "post-a-post-with-videos",
         
-          window.location.href = "/sample-posts/2023/03/20/tables.html";
+          title: "a post with videos",
         
-      },
-    },{id: "post-a-post-with-table-of-contents",
-      
-        title: "a post with table of contents",
-      
-      description: "an example of a blog post with table of contents",
-      section: "Posts",
-      handler: () => {
+        description: "this is what included videos could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/04/24/videos.html";
+          
+        },
+      },{id: "post-displaying-beautiful-tables-with-bootstrap-tables",
         
-          window.location.href = "/sample-posts/2023/03/20/table-of-contents.html";
+          title: "displaying beautiful tables with Bootstrap Tables",
         
-      },
-    },{id: "post-a-post-with-giscus-comments",
-      
-        title: "a post with giscus comments",
-      
-      description: "an example of a blog post with giscus comments",
-      section: "Posts",
-      handler: () => {
+        description: "an example of how to use Bootstrap Tables",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/03/20/tables.html";
+          
+        },
+      },{id: "post-a-post-with-table-of-contents",
         
-          window.location.href = "/sample-posts/external-services/2022/12/10/giscus-comments.html";
+          title: "a post with table of contents",
         
-      },
-    },{id: "post-a-post-with-redirect",
-      
-        title: "a post with redirect",
-      
-      description: "you can also redirect to assets like pdf",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with table of contents",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2023/03/20/table-of-contents.html";
+          
+        },
+      },{id: "post-a-post-with-giscus-comments",
         
-          window.location.href = "/assets/pdf/example_pdf.pdf";
+          title: "a post with giscus comments",
         
-      },
-    },{id: "post-a-post-with-diagrams",
-      
-        title: "a post with diagrams",
-      
-      description: "an example of a blog post with diagrams",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with giscus comments",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/external-services/2022/12/10/giscus-comments.html";
+          
+        },
+      },{id: "post-a-post-with-redirect",
         
-          window.location.href = "/2021/07/04/diagrams.html";
+          title: "a post with redirect",
         
-      },
-    },{id: "post-a-distill-style-blog-post",
-      
-        title: "a distill-style blog post",
-      
-      description: "an example of a distill-style blog post and main elements",
-      section: "Posts",
-      handler: () => {
+        description: "you can also redirect to assets like pdf",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/assets/pdf/example_pdf.pdf";
+          
+        },
+      },{id: "post-a-post-with-diagrams",
         
-          window.location.href = "/2021/05/22/distill.html";
+          title: "a post with diagrams",
         
-      },
-    },{id: "post-a-post-with-twitter",
-      
-        title: "a post with twitter",
-      
-      description: "an example of a blog post with twitter",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with diagrams",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/2021/07/04/diagrams.html";
+          
+        },
+      },{id: "post-a-distill-style-blog-post",
         
-          window.location.href = "/sample-posts/external-services/2020/09/28/twitter.html";
+          title: "a distill-style blog post",
         
-      },
-    },{id: "post-a-post-with-disqus-comments",
-      
-        title: "a post with disqus comments",
-      
-      description: "an example of a blog post with disqus comments",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a distill-style blog post and main elements",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/2021/05/22/distill.html";
+          
+        },
+      },{id: "post-a-post-with-twitter",
         
-          window.location.href = "/sample-posts/external-services/2015/10/20/disqus-comments.html";
+          title: "a post with twitter",
         
-      },
-    },{id: "post-a-post-with-math",
-      
-        title: "a post with math",
-      
-      description: "an example of a blog post with some math",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with twitter",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/external-services/2020/09/28/twitter.html";
+          
+        },
+      },{id: "post-a-post-with-disqus-comments",
         
-          window.location.href = "/sample-posts/2015/10/20/math.html";
+          title: "a post with disqus comments",
         
-      },
-    },{id: "post-a-post-with-code",
-      
-        title: "a post with code",
-      
-      description: "an example of a blog post with some code",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with disqus comments",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/external-services/2015/10/20/disqus-comments.html";
+          
+        },
+      },{id: "post-a-post-with-math",
         
-          window.location.href = "/sample-posts/2015/07/15/code.html";
+          title: "a post with math",
         
-      },
-    },{id: "post-a-post-with-images",
-      
-        title: "a post with images",
-      
-      description: "this is what included images could look like",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with some math",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2015/10/20/math.html";
+          
+        },
+      },{id: "post-a-post-with-code",
         
-          window.location.href = "/sample-posts/2015/05/15/images.html";
+          title: "a post with code",
         
-      },
-    },{id: "post-a-post-with-formatting-and-links",
-      
-        title: "a post with formatting and links",
-      
-      description: "march &amp; april, looking forward to summer",
-      section: "Posts",
-      handler: () => {
+        description: "an example of a blog post with some code",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2015/07/15/code.html";
+          
+        },
+      },{id: "post-a-post-with-images",
         
-          window.location.href = "/sample-posts/2015/03/15/formatting-and-links.html";
+          title: "a post with images",
         
-      },
-    },{
+        description: "this is what included images could look like",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2015/05/15/images.html";
+          
+        },
+      },{id: "post-a-post-with-formatting-and-links",
+        
+          title: "a post with formatting and links",
+        
+        description: "march &amp; april, looking forward to summer",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/sample-posts/2015/03/15/formatting-and-links.html";
+          
+        },
+      },{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/data-science-fundamentals.html";
+            },},{id: "teachings-introduction-to-machine-learning",
+          title: 'Introduction to Machine Learning',
+          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/introduction-to-machine-learning.html";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
@@ -361,11 +382,11 @@ ninja.data = [{
           window.open("mailto:%63%6F%6E%74%61%63%74@%73%61%6E%64%65%72%72%6F%62%65%72%74%69.%63%6F%6D", "_blank");
         },
       },{
-        id: 'social-github',
-        title: 'GitHub',
+        id: 'social-scholar',
+        title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/sanderroberti", "_blank");
+          window.open("https://scholar.google.com/citations?user=ii4M7kkAAAAJ", "_blank");
         },
       },{
         id: 'social-linkedin',
@@ -382,11 +403,11 @@ ninja.data = [{
           window.open("https://orcid.org/0000-0002-6275-7442", "_blank");
         },
       },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=ii4M7kkAAAAJ", "_blank");
+          window.open("https://github.com/sanderroberti", "_blank");
         },
       },{
       id: 'light-theme',
