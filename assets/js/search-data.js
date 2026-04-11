@@ -48,11 +48,11 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=ii4M7kkAAAAJ", "_blank");
         },
       },{
-        id: 'social-linkedin',
-        title: 'LinkedIn',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/sanderroberti", "_blank");
+          window.open("https://github.com/sanderroberti", "_blank");
         },
       },{
         id: 'social-orcid',
@@ -62,11 +62,11 @@ ninja.data = [{
           window.open("https://orcid.org/0000-0002-6275-7442", "_blank");
         },
       },{
-        id: 'social-github',
-        title: 'GitHub',
+        id: 'social-linkedin',
+        title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/sanderroberti", "_blank");
+          window.open("https://www.linkedin.com/in/sanderroberti", "_blank");
         },
       },{
       id: 'light-theme',
